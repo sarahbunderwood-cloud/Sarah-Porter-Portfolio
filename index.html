@@ -68,7 +68,18 @@
       display: flex; align-items: center; justify-content: center;
       color: var(--accent); font-weight: 600; text-align: center; padding: 20px;
     }
+    .photo img { width: 100%; height: 100%; object-fit: cover; object-position: center 20%; border-radius: 20px; display: block; }
+    .photo.has-img { padding: 0; background: none; box-shadow: 14px 14px 0 var(--accent-soft); }
     .about-grid p + p { margin-top: 16px; }
+
+    .timeline { display: grid; gap: 18px; }
+    .job { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 22px 24px; display: grid; grid-template-columns: 170px 1fr; gap: 20px; }
+    .job .when { color: var(--accent); font-weight: 600; font-size: 0.9rem; }
+    .job h3 { font-size: 1.2rem; }
+    .job .org { color: var(--muted); font-size: 0.95rem; margin-bottom: 6px; }
+    .job p { color: var(--muted); font-size: 0.95rem; }
+    .contact-info { margin-top: 22px; color: var(--muted); }
+    .contact-info a { color: var(--ink); font-weight: 600; }
     .facts { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
     .fact { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
     .fact strong { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
@@ -101,10 +112,11 @@
 
     @media (max-width: 760px) {
       nav ul { gap: 16px; }
-      nav ul li:nth-child(n+4) { display: none; }
+      nav ul li:nth-child(n+5) { display: none; }
       .hero { padding: 70px 0 60px; }
       .about-grid { grid-template-columns: 1fr; gap: 32px; }
       .photo { max-width: 320px; }
+      .job { grid-template-columns: 1fr; gap: 6px; }
     }
   </style>
 </head>
@@ -115,6 +127,7 @@
       <a href="#top" class="logo">Sarah Porter<span>.</span></a>
       <ul>
         <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
         <li><a href="#work">Work</a></li>
         <li><a href="#skills">Skills</a></li>
         <li><a href="#contact">Contact</a></li>
@@ -124,9 +137,9 @@
 
   <header class="hero" id="top">
     <div class="wrap">
-      <div class="eyebrow">Experience Design &amp; Management · BYU</div>
+      <div class="eyebrow">Experience Design &amp; Management · BYU Marriott School of Business</div>
       <h1>I design experiences people remember.</h1>
-      <p>Hi, I'm Sarah Porter, a student at Brigham Young University studying Experience Design and Management. I love creating events, stories, and spaces that help people connect, learn, and feel cared for.</p>
+      <p>Hi, I'm Sarah Porter, a business student at BYU studying Experience Design and Management. I'm an aspiring management professional who loves mentoring people and creating customer experiences that leave them feeling cared for.</p>
       <div class="btns">
         <a href="#work" class="btn primary">See my work</a>
         <a href="#contact" class="btn">Get in touch</a>
@@ -136,16 +149,65 @@
 
   <section id="about">
     <div class="wrap about-grid">
-      <div class="photo">Add your photo here<br>(images/sarah.jpg)</div>
+      <div class="photo has-img"><img src="images/headshot%20from%20orientation%20sept%202026.png" alt="Headshot of Sarah Porter"></div>
       <div>
         <h2>About me</h2>
-        <p>I'm an Experience Design and Management student at BYU in Provo, Utah. I'm drawn to the details that turn an ordinary moment into a meaningful one, from how a guest is welcomed to how a story is told with data.</p>
-        <p>Serving an 18-month full-time mission taught me how to lead with patience, listen first, and look after the people I work with. I bring that same approach to every team and project I'm part of.</p>
+        <p>I'm a business student at the BYU Marriott School of Business in the Experience Design and Management (ExDM) program, with a focus on project management and operational excellence. People sometimes assume ExDM is "basically hospitality," but it's much bigger: designing every interaction between a business, its employees, and its customers.</p>
+        <p>I've managed teams in the service industry and served an 18-month volunteer mission, and both taught me to lead by inviting people in and genuinely caring for them. My goal is a management role where I can combine strong business skills with service-minded, impactful leadership.</p>
         <div class="facts">
           <div class="fact"><strong>School</strong>Brigham Young University</div>
-          <div class="fact"><strong>Major</strong>Experience Design &amp; Mgmt.</div>
+          <div class="fact"><strong>Program</strong>Experience Design &amp; Mgmt.</div>
           <div class="fact"><strong>Based in</strong>Provo, Utah</div>
-          <div class="fact"><strong>Graduating</strong>Add year</div>
+          <div class="fact"><strong>Graduating</strong>April 2028</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience</h2>
+      <p class="lede">Where I've learned to lead, serve, and create great experiences.</p>
+      <div class="timeline">
+        <div class="job">
+          <div class="when">Jun 2025 – Nov 2026</div>
+          <div>
+            <h3>Project Teams Member</h3>
+            <div class="org">BYU Marriott School of Business · Provo, UT</div>
+            <p>Supported project management and internal communication, using Microsoft Excel and administrative organization to keep teams coordinated.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Dec 2023 – Jun 2025</div>
+          <div>
+            <h3>Full-time Volunteer Missionary</h3>
+            <div class="org">The Church of Jesus Christ of Latter-day Saints · Las Vegas, NV</div>
+            <p>Served 18 months coaching and mentoring others, managing my own time and goals, and leading with empathy.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">May 2023 – Dec 2023</div>
+          <div>
+            <h3>Assistant Manager <span style="font-weight:500">(promoted from Crew Member)</span></h3>
+            <div class="org">Regal · Covington, LA</div>
+            <p>Promoted within two months. Led crew members, managed events, and focused on delivering a great guest experience.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Jan 2021 – Jul 2022</div>
+          <div>
+            <h3>Server</h3>
+            <div class="org">Mandeville Seafood · Mandeville, LA</div>
+            <p>Created a delightful dining experience for a wide variety of guests while keeping tables clean and organized.</p>
+          </div>
+        </div>
+        <div class="job">
+          <div class="when">Jul 2022</div>
+          <div>
+            <h3>Volunteer Swim Instructor</h3>
+            <div class="org">UP-21 Foundation Summer Camp · Mandeville, LA</div>
+            <p>Taught children with Down syndrome to swim through patient, supportive instruction, and helped them grow confident in the water.</p>
+          </div>
         </div>
       </div>
     </div>
@@ -175,12 +237,12 @@
           </div>
         </article>
         <article class="project">
-          <div class="thumb">✨</div>
+          <div class="thumb">💬</div>
           <div class="body">
-            <span class="tag">Experience design</span>
-            <h3>Your Next Project</h3>
-            <p>Add a short description of another project you're proud of: what the goal was, what you did, and the result.</p>
-            <a href="#" class="more">Read more →</a>
+            <span class="tag">Writing · LinkedIn</span>
+            <h3>"Basically Hospitality?"</h3>
+            <p>A LinkedIn post explaining what Experience Design and Management really is: the creative problem solving behind every interaction between a business, its employees, and its customers.</p>
+            <a href="https://www.linkedin.com/in/sarah-porter-byu2028/recent-activity/all/" class="more" target="_blank" rel="noopener">Read on LinkedIn →</a>
           </div>
         </article>
       </div>
@@ -192,10 +254,12 @@
       <h2>What I bring</h2>
       <p class="lede">Skills I've built through coursework, leadership, and hands-on projects.</p>
       <div class="skills">
-        <div class="skill"><h3>Experience design</h3><p>Planning guest journeys, events, and activities with purpose from start to finish.</p></div>
-        <div class="skill"><h3>Data storytelling</h3><p>Using charts and clear writing to make information easy to understand.</p></div>
-        <div class="skill"><h3>Leadership</h3><p>Guiding and caring for teams, built through full-time missionary service.</p></div>
-        <div class="skill"><h3>Communication</h3><p>Presenting, writing, and connecting with people from all backgrounds.</p></div>
+        <div class="skill"><h3>Customer experience</h3><p>Designing guest and customer journeys, shaped by years in restaurants and entertainment.</p></div>
+        <div class="skill"><h3>Project management</h3><p>Keeping projects organized and on track with Microsoft Excel and strong administrative organization.</p></div>
+        <div class="skill"><h3>Coaching &amp; mentoring</h3><p>Helping people grow, from training crew members to teaching kids to swim.</p></div>
+        <div class="skill"><h3>Event management</h3><p>Planning and running events that people enjoy and remember.</p></div>
+        <div class="skill"><h3>Data storytelling</h3><p>Turning numbers into clear, visual stories that help people decide.</p></div>
+        <div class="skill"><h3>Time management</h3><p>Balancing school, work, and service while staying dependable.</p></div>
       </div>
     </div>
   </section>
@@ -203,11 +267,12 @@
   <section id="contact" class="contact">
     <div class="wrap">
       <h2>Let's connect</h2>
-      <p class="lede">I'm always happy to talk about internships, events, or collaborations.</p>
+      <p class="lede">I'm open to internships and management opportunities in Provo, on-site, hybrid, or remote. I'd love to hear from you.</p>
       <div class="btns">
-        <a href="mailto:your.email@example.com" class="btn primary">Email me</a>
-        <a href="https://www.linkedin.com/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+        <a href="mailto:sarahjunderwood18@gmail.com" class="btn primary">Email me</a>
+        <a href="https://www.linkedin.com/in/sarah-porter-byu2028" class="btn" target="_blank" rel="noopener">LinkedIn</a>
       </div>
+      <p class="contact-info">sarahjunderwood18@gmail.com · Provo, Utah</p>
     </div>
   </section>
 
