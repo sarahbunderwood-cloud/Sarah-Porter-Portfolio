@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sarah Porter | Experience Design Portfolio</title>
+  <meta name="description" content="Portfolio of Sarah Porter, Experience Design and Management student at Brigham Young University.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --ink: #1f2a2e;
+      --muted: #5b676b;
+      --paper: #fbf8f3;
+      --card: #ffffff;
+      --accent: #c8553d;
+      --accent-soft: #f3ddd5;
+      --line: #e7e1d8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.65;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: rgba(251, 248, 243, 0.92);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; justify-content: space-between; align-items: center; height: 64px; }
+    .logo { font-family: 'Fraunces', serif; font-weight: 700; font-size: 1.25rem; text-decoration: none; }
+    .logo span { color: var(--accent); }
+    nav ul { list-style: none; display: flex; gap: 28px; }
+    nav ul a { text-decoration: none; font-weight: 500; font-size: 0.95rem; color: var(--muted); }
+    nav ul a:hover { color: var(--accent); }
+
+    /* Hero */
+    .hero { padding: 110px 0 90px; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.8rem; font-weight: 600; color: var(--accent); }
+    h1, h2, h3 { font-family: 'Fraunces', serif; line-height: 1.15; }
+    .hero h1 { font-size: clamp(2.6rem, 6vw, 4.4rem); margin: 14px 0 22px; max-width: 14ch; }
+    .hero p { font-size: 1.2rem; color: var(--muted); max-width: 56ch; }
+    .btns { margin-top: 34px; display: flex; gap: 14px; flex-wrap: wrap; }
+    .btn {
+      display: inline-block; padding: 13px 26px; border-radius: 999px;
+      font-weight: 600; text-decoration: none; border: 2px solid var(--ink);
+      transition: transform .15s ease;
+    }
+    .btn:hover { transform: translateY(-2px); }
+    .btn.primary { background: var(--ink); color: var(--paper); }
+
+    /* Sections */
+    section { padding: 80px 0; border-top: 1px solid var(--line); }
+    section h2 { font-size: 2.2rem; margin-bottom: 10px; }
+    .lede { color: var(--muted); margin-bottom: 40px; max-width: 60ch; }
+
+    .about-grid { display: grid; grid-template-columns: 1fr 1.4fr; gap: 56px; align-items: start; }
+    .photo {
+      aspect-ratio: 4 / 5; border-radius: 20px; background: var(--accent-soft);
+      display: flex; align-items: center; justify-content: center;
+      color: var(--accent); font-weight: 600; text-align: center; padding: 20px;
+    }
+    .about-grid p + p { margin-top: 16px; }
+    .facts { margin-top: 28px; display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .fact { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; }
+    .fact strong { display: block; font-size: 0.8rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); }
+
+    .projects { display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px; }
+    .project {
+      background: var(--card); border: 1px solid var(--line); border-radius: 18px;
+      overflow: hidden; display: flex; flex-direction: column;
+      transition: box-shadow .2s ease, transform .2s ease;
+    }
+    .project:hover { transform: translateY(-4px); box-shadow: 0 14px 30px rgba(31, 42, 46, .08); }
+    .thumb { height: 170px; background: var(--accent-soft); display: flex; align-items: center; justify-content: center; font-size: 2.6rem; }
+    .project .body { padding: 22px; flex: 1; display: flex; flex-direction: column; }
+    .tag { font-size: 0.75rem; font-weight: 600; color: var(--accent); text-transform: uppercase; letter-spacing: .08em; }
+    .project h3 { font-size: 1.35rem; margin: 8px 0 10px; }
+    .project p { color: var(--muted); font-size: 0.97rem; flex: 1; }
+    .project a.more { margin-top: 18px; font-weight: 600; text-decoration: none; color: var(--ink); }
+    .project a.more:hover { color: var(--accent); }
+
+    .skills { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 20px; }
+    .skill { background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 24px; }
+    .skill h3 { font-size: 1.15rem; margin-bottom: 8px; }
+    .skill p { color: var(--muted); font-size: 0.95rem; }
+
+    .contact { text-align: center; }
+    .contact .lede { margin: 0 auto 30px; }
+    .contact .btns { justify-content: center; }
+
+    footer { padding: 30px 0; text-align: center; color: var(--muted); font-size: 0.9rem; border-top: 1px solid var(--line); }
+
+    @media (max-width: 760px) {
+      nav ul { gap: 16px; }
+      nav ul li:nth-child(n+4) { display: none; }
+      .hero { padding: 70px 0 60px; }
+      .about-grid { grid-template-columns: 1fr; gap: 32px; }
+      .photo { max-width: 320px; }
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <div class="wrap">
+      <a href="#top" class="logo">Sarah Porter<span>.</span></a>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#work">Work</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <div class="eyebrow">Experience Design &amp; Management · BYU</div>
+      <h1>I design experiences people remember.</h1>
+      <p>Hi, I'm Sarah Porter, a student at Brigham Young University studying Experience Design and Management. I love creating events, stories, and spaces that help people connect, learn, and feel cared for.</p>
+      <div class="btns">
+        <a href="#work" class="btn primary">See my work</a>
+        <a href="#contact" class="btn">Get in touch</a>
+      </div>
+    </div>
+  </header>
+
+  <section id="about">
+    <div class="wrap about-grid">
+      <div class="photo">Add your photo here<br>(images/sarah.jpg)</div>
+      <div>
+        <h2>About me</h2>
+        <p>I'm an Experience Design and Management student at BYU in Provo, Utah. I'm drawn to the details that turn an ordinary moment into a meaningful one, from how a guest is welcomed to how a story is told with data.</p>
+        <p>Serving an 18-month full-time mission taught me how to lead with patience, listen first, and look after the people I work with. I bring that same approach to every team and project I'm part of.</p>
+        <div class="facts">
+          <div class="fact"><strong>School</strong>Brigham Young University</div>
+          <div class="fact"><strong>Major</strong>Experience Design &amp; Mgmt.</div>
+          <div class="fact"><strong>Based in</strong>Provo, Utah</div>
+          <div class="fact"><strong>Graduating</strong>Add year</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="work">
+    <div class="wrap">
+      <h2>Selected work</h2>
+      <p class="lede">A few projects from my classes and experiences. Click any project to read the full story.</p>
+      <div class="projects">
+        <article class="project">
+          <div class="thumb">🤝</div>
+          <div class="body">
+            <span class="tag">Event design</span>
+            <h3>Mentorship Booth</h3>
+            <p>An interactive booth where visitors practiced mentoring through role-play personality cards, supported by a custom booth flyer.</p>
+            <a href="#" class="more">Read more →</a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="thumb">📊</div>
+          <div class="body">
+            <span class="tag">Data storytelling · EXDM 423</span>
+            <h3>Data Storytelling Project</h3>
+            <p>Turning raw numbers into a clear, visual story that helps an audience understand what matters and act on it.</p>
+            <a href="#" class="more">Read more →</a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="thumb">✨</div>
+          <div class="body">
+            <span class="tag">Experience design</span>
+            <h3>Your Next Project</h3>
+            <p>Add a short description of another project you're proud of: what the goal was, what you did, and the result.</p>
+            <a href="#" class="more">Read more →</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>What I bring</h2>
+      <p class="lede">Skills I've built through coursework, leadership, and hands-on projects.</p>
+      <div class="skills">
+        <div class="skill"><h3>Experience design</h3><p>Planning guest journeys, events, and activities with purpose from start to finish.</p></div>
+        <div class="skill"><h3>Data storytelling</h3><p>Using charts and clear writing to make information easy to understand.</p></div>
+        <div class="skill"><h3>Leadership</h3><p>Guiding and caring for teams, built through full-time missionary service.</p></div>
+        <div class="skill"><h3>Communication</h3><p>Presenting, writing, and connecting with people from all backgrounds.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Let's connect</h2>
+      <p class="lede">I'm always happy to talk about internships, events, or collaborations.</p>
+      <div class="btns">
+        <a href="mailto:your.email@example.com" class="btn primary">Email me</a>
+        <a href="https://www.linkedin.com/" class="btn" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © <span id="year"></span> Sarah Porter · Built for EXDM 495
+  </footer>
+
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
