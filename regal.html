@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Regal Cleaning System | Sarah Porter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#1f2a2e; --muted:#5b676b; --paper:#fbf8f3; --card:#fff; --accent:#c8553d; --accent-soft:#f3ddd5; --line:#e7e1d8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+    a { color:inherit; }
+    .wrap { max-width:860px; margin:0 auto; padding:0 24px; }
+    nav { border-bottom:1px solid var(--line); background:rgba(251,248,243,.92); position:sticky; top:0; z-index:5; }
+    nav .wrap { max-width:1040px; display:flex; justify-content:space-between; align-items:center; height:64px; }
+    .logo { font-family:'Fraunces',serif; font-weight:700; font-size:1.25rem; text-decoration:none; }
+    .logo span { color:var(--accent); }
+    .back { text-decoration:none; font-weight:500; color:var(--muted); }
+    .back:hover { color:var(--accent); }
+    h1,h2,h3 { font-family:'Fraunces',serif; line-height:1.15; }
+    header.cs { padding:80px 0 40px; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:.8rem; font-weight:600; color:var(--accent); }
+    header.cs h1 { font-size:clamp(2.3rem,5vw,3.6rem); margin:12px 0 18px; }
+    header.cs p.sum { font-size:1.15rem; color:var(--muted); max-width:62ch; }
+    .meta { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin-top:34px; }
+    .meta div { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:.95rem; }
+    .meta strong { display:block; font-size:.75rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+    .hero-visual { margin:10px 0 50px; }
+    section.step { padding:40px 0; border-top:1px solid var(--line); display:grid; grid-template-columns:170px 1fr; gap:28px; }
+    section.step h2 { font-size:1.6rem; }
+    section.step .num { font-family:'Fraunces',serif; color:var(--accent); font-size:1rem; font-weight:700; }
+    section.step p + p, section.step ul { margin-top:12px; }
+    section.step ul { padding-left:20px; }
+    section.step li { margin-bottom:6px; }
+    .stat { display:inline-block; background:var(--accent-soft); color:var(--accent); font-family:'Fraunces',serif; font-weight:700; font-size:3rem; line-height:1; padding:18px 24px; border-radius:16px; margin:6px 0 10px; }
+    .callout { background:var(--card); border-left:4px solid var(--accent); padding:16px 20px; border-radius:0 12px 12px 0; margin-top:14px; }
+    .next { padding:50px 0 70px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:12px 24px; border-radius:999px; font-weight:600; text-decoration:none; border:2px solid var(--ink); }
+    .btn.primary { background:var(--ink); color:var(--paper); }
+    footer { padding:30px 0; text-align:center; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); }
+    .compare { display:grid; grid-template-columns:1fr 1fr; gap:18px; }
+    .panel { border-radius:18px; padding:24px; border:1px solid var(--line); background:var(--card); }
+    .panel.before { background:#f1eeea; color:var(--muted); }
+    .panel h3 { font-size:1.15rem; margin-bottom:12px; }
+    .mess { font-size:.85rem; line-height:1.4; }
+    .mess span { display:inline-block; background:#fff; border:1px dashed #bbb; border-radius:6px; padding:4px 8px; margin:4px; transform:rotate(-2deg); }
+    .mess span:nth-child(even) { transform:rotate(3deg); }
+    .check { list-style:none; }
+    .check li { padding:7px 0; border-bottom:1px solid var(--line); font-size:.92rem; }
+    .check li::before { content:'✓'; display:inline-block; width:22px; height:22px; line-height:22px; text-align:center; margin-right:10px; border-radius:6px; background:var(--accent-soft); color:var(--accent); font-weight:700; }
+    .check .area { font-size:.72rem; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); font-weight:600; padding-top:12px; border:none; }
+    .check .area::before { display:none; }
+    @media (max-width:700px) { .compare { grid-template-columns:1fr; } }
+    @media (max-width:700px) { section.step { grid-template-columns:1fr; gap:8px; } }
+  </style>
+</head>
+<body>
+  <nav><div class="wrap"><a href="index.html" class="logo">Sarah Porter<span>.</span></a><a href="index.html#work" class="back">← All case studies</a></div></nav>
+
+  <header class="cs"><div class="wrap">
+    <div class="eyebrow">Case study · Operations &amp; team leadership</div>
+    <h1>Regal: making clean-up expectations impossible to miss</h1>
+    <p class="sum">As assistant manager, I rebuilt a scattered set of cleaning instructions into one clear checklist, so every crew member, new or experienced, knew exactly what "done" looked like.</p>
+    <div class="meta">
+      <div><strong>Client</strong>Regal Cinemas, Covington, LA</div>
+      <div><strong>Role</strong>Assistant Manager</div>
+      <div><strong>My contribution</strong>Redesigned &amp; rolled out the cleaning system</div>
+      <div><strong>Focus</strong>Crew training &amp; guest experience</div>
+    </div>
+  </div></header>
+  <div class="wrap hero-visual">
+    <div class="compare">
+      <div class="panel before"><h3>Before: hunt for it</h3><div class="mess"><span>old binder?</span><span>ask a manager</span><span>sticky note</span><span>"I thought someone else did it"</span><span>outdated list</span><span>word of mouth</span></div></div>
+      <div class="panel"><h3>After: one clear list</h3><ul class="check"><li class="area">Auditoriums</li><li>Sweep rows &amp; clear trash</li><li>Wipe cup holders &amp; armrests</li><li class="area">Concessions</li><li>Sanitize counters &amp; machines</li><li>Restock &amp; date-check supplies</li><li class="area">Lobby &amp; restrooms</li><li>Check, clean &amp; initial log</li></ul></div>
+    </div>
+    <p style="color:var(--muted);font-size:.9rem;margin-top:14px">Illustration of the before and after. Checklist items are representative.</p>
+  </div>
+  <div class="wrap">
+    <section class="step"><div><div class="num">01</div><h2>Context</h2></div><div><p>Regal is one of the largest movie theater chains in the country. At my theater in Covington, Louisiana, a small crew handles everything from concessions to auditorium turnover, and guests expect a clean, comfortable space every time they walk in.</p></div></section>
+    <section class="step"><div><div class="num">02</div><h2>Problem</h2></div><div><p>Crew training and turnover were a constant challenge, and clean-up was where it showed. The instructions for cleaning tasks and expectations were nearly impossible to find. New crew members had to hunt for them or guess, so tasks were missed or done differently from shift to shift. That affected sanitation and the guest experience.</p></div></section>
+    <section class="step"><div><div class="num">03</div><h2>Action</h2></div><div><ul><li><strong>Rebuilt the cleaning list from scratch.</strong> I gathered the scattered expectations into one clear, complete checklist, organized by area, so nothing depended on memory or word of mouth.</li><li><strong>Made it easy to find and follow.</strong> The list lived where the work happened, so any crew member could pick it up and know what "done" meant.</li><li><strong>Put it into practice and followed through.</strong> I applied the checklist on every shift and personally made sure each task was completed, holding the standard until it became the norm.</li></ul></div></section>
+    <section class="step"><div><div class="num">04</div><h2>Result</h2></div><div><p>Cleaning stopped depending on who was working. With one clear standard, tasks got done consistently and the theater stayed sanitary for guests and crew. New crew members could get up to speed without hunting for instructions, which made training easier.</p><p><strong>How I'd keep measuring success:</strong> fewer missed tasks on closing checks, fewer cleanliness complaints from guests, and less time needed to train new crew.</p><div class="callout">What I learned: a lot of "people problems" are really system problems. When expectations are clear and easy to find, people rise to meet them.</div></div></section>
+    <div class="next"><a href="education-in-zion.html" class="btn">← Education in Zion</a><a href="index.html#contact" class="btn primary">Get in touch →</a></div>
+  </div>
+
+  <footer>© <span id="year"></span> Sarah Porter · <a href="https://www.linkedin.com/in/sarah-porter-byu2028" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:sarahjunderwood18@gmail.com">sarahjunderwood18@gmail.com</a></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

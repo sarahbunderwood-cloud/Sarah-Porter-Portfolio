@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mentors R Us | Sarah Porter</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root { --ink:#1f2a2e; --muted:#5b676b; --paper:#fbf8f3; --card:#fff; --accent:#c8553d; --accent-soft:#f3ddd5; --line:#e7e1d8; }
+    * { box-sizing:border-box; margin:0; padding:0; }
+    body { font-family:'Inter',system-ui,sans-serif; color:var(--ink); background:var(--paper); line-height:1.7; }
+    a { color:inherit; }
+    .wrap { max-width:860px; margin:0 auto; padding:0 24px; }
+    nav { border-bottom:1px solid var(--line); background:rgba(251,248,243,.92); position:sticky; top:0; z-index:5; }
+    nav .wrap { max-width:1040px; display:flex; justify-content:space-between; align-items:center; height:64px; }
+    .logo { font-family:'Fraunces',serif; font-weight:700; font-size:1.25rem; text-decoration:none; }
+    .logo span { color:var(--accent); }
+    .back { text-decoration:none; font-weight:500; color:var(--muted); }
+    .back:hover { color:var(--accent); }
+    h1,h2,h3 { font-family:'Fraunces',serif; line-height:1.15; }
+    header.cs { padding:80px 0 40px; }
+    .eyebrow { text-transform:uppercase; letter-spacing:.14em; font-size:.8rem; font-weight:600; color:var(--accent); }
+    header.cs h1 { font-size:clamp(2.3rem,5vw,3.6rem); margin:12px 0 18px; }
+    header.cs p.sum { font-size:1.15rem; color:var(--muted); max-width:62ch; }
+    .meta { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:14px; margin-top:34px; }
+    .meta div { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:14px 16px; font-size:.95rem; }
+    .meta strong { display:block; font-size:.75rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+    .hero-visual { margin:10px 0 50px; }
+    section.step { padding:40px 0; border-top:1px solid var(--line); display:grid; grid-template-columns:170px 1fr; gap:28px; }
+    section.step h2 { font-size:1.6rem; }
+    section.step .num { font-family:'Fraunces',serif; color:var(--accent); font-size:1rem; font-weight:700; }
+    section.step p + p, section.step ul { margin-top:12px; }
+    section.step ul { padding-left:20px; }
+    section.step li { margin-bottom:6px; }
+    .stat { display:inline-block; background:var(--accent-soft); color:var(--accent); font-family:'Fraunces',serif; font-weight:700; font-size:3rem; line-height:1; padding:18px 24px; border-radius:16px; margin:6px 0 10px; }
+    .callout { background:var(--card); border-left:4px solid var(--accent); padding:16px 20px; border-radius:0 12px 12px 0; margin-top:14px; }
+    .next { padding:50px 0 70px; border-top:1px solid var(--line); display:flex; justify-content:space-between; gap:16px; flex-wrap:wrap; }
+    .btn { display:inline-block; padding:12px 24px; border-radius:999px; font-weight:600; text-decoration:none; border:2px solid var(--ink); }
+    .btn.primary { background:var(--ink); color:var(--paper); }
+    footer { padding:30px 0; text-align:center; color:var(--muted); font-size:.9rem; border-top:1px solid var(--line); }
+    .cards { display:grid; grid-template-columns:repeat(auto-fit,minmax(120px,1fr)); gap:12px; }
+    .pc { border-radius:14px; padding:18px 12px; text-align:center; color:#fff; font-weight:600; box-shadow:4px 4px 0 var(--ink); border:2px solid var(--ink); }
+    .pc span { display:block; font-family:'Fraunces',serif; font-size:1.3rem; }
+    .pc small { font-weight:500; opacity:.95; }
+    .flyer { margin-top:18px; background:#ffd166; border:3px solid var(--ink); border-radius:18px; padding:28px; display:flex; gap:24px; align-items:center; box-shadow:8px 8px 0 var(--ink); }
+    .flyer h3 { font-size:1.9rem; }
+    .qr { flex:none; width:96px; height:96px; background:repeating-conic-gradient(var(--ink) 0 25%, #fff 0 50%) 0 0/16px 16px; border:6px solid #fff; outline:3px solid var(--ink); }
+    @media (max-width:700px) { section.step { grid-template-columns:1fr; gap:8px; } }
+  </style>
+</head>
+<body>
+  <nav><div class="wrap"><a href="index.html" class="logo">Sarah Porter<span>.</span></a><a href="index.html#work" class="back">← All case studies</a></div></nav>
+
+  <header class="cs"><div class="wrap">
+    <div class="eyebrow">Case study · Experience design</div>
+    <h1>Mentors R Us: helping business students find their next step</h1>
+    <p class="sum">An interactive booth that turned "I don't know what to do next" into a clear plan, by teaching students how to find a mentor and connecting them with one.</p>
+    <div class="meta">
+      <div><strong>Client</strong>BYU business students</div>
+      <div><strong>Setting</strong>ExDM class booth</div>
+      <div><strong>My role</strong>Concept, role-play design, flyer &amp; handouts</div>
+      <div><strong>Result</strong>70% felt more confident</div>
+    </div>
+  </div></header>
+  <div class="wrap hero-visual">
+    <div class="cards"><div class="pc" style="background:#ef476f"><span>Jesse</span><small>Student persona</small></div><div class="pc" style="background:#118ab2"><span>Taylor</span><small>Student persona</small></div><div class="pc" style="background:#06a77d"><span>Peyton</span><small>Student persona</small></div><div class="pc" style="background:#8338ec"><span>Alex</span><small>Student persona</small></div><div class="pc" style="background:#f77f00"><span>Quinn</span><small>Student persona</small></div><div class="pc" style="background:#3a86ff"><span>Blake</span><small>Student persona</small></div></div>
+    <div class="flyer"><div class="qr" aria-hidden="true"></div><div><div class="eyebrow" style="color:var(--ink)">Mentors R Us</div><h3>Looking for a mentor? Ask us how.</h3><p>Schedule an appointment and help us get to know you!</p></div></div>
+    <p style="color:var(--muted);font-size:.9rem;margin-top:14px">Illustration of the six role-play personas and the booth flyer.</p>
+  </div>
+  <div class="wrap">
+    <section class="step"><div><div class="num">01</div><h2>Context</h2></div><div><p>Business students at BYU are surrounded by career advice, but many never get personal guidance on what to do next. Mentors R Us was designed as a booth experience for business students in my program, a place to stop by, talk through where they are, and leave with a plan.</p></div></section>
+    <section class="step"><div><div class="num">02</div><h2>Problem</h2></div><div><p>Many business students didn't know what their next professional step should be, and they didn't know how to find someone to help them figure it out. Finding a mentor felt intimidating and unclear, so most students simply didn't do it.</p></div></section>
+    <section class="step"><div><div class="num">03</div><h2>Action</h2></div><div><p>I designed the booth around learning by doing rather than handing out information:</p><ul><li><strong>Role-play personality cards.</strong> Six student personas (Jesse, Taylor, Peyton, Alex, Quinn and Blake) let students see themselves in a character and practice how to approach a potential mentor.</li><li><strong>A retro, colorful brand.</strong> A bold flyer with one simple hook, "Looking for a mentor? Ask us how," and a QR code to schedule an appointment, with no clutter.</li><li><strong>Pass-along handouts.</strong> Small cut-out cards with the QR code and a quick step-by-step so students could share it with friends.</li><li><strong>Research behind the scenes.</strong> Students told us about their goals, and we did the research to connect them with a fitting mentor.</li></ul></div></section>
+    <section class="step"><div><div class="num">04</div><h2>Result</h2></div><div><div class="stat">70%</div><p>of participating students reported an increase in confidence in their professional skills. Many walked away knowing exactly what their next professional step was, and how to find a mentor who could help them take it.</p><div class="callout">What I learned: people don't need more information; they need a low-pressure way to practice. The role-play turned an intimidating ask into something fun.</div></div></section>
+    <div class="next"><a href="index.html#work" class="btn">← Back to all work</a><a href="education-in-zion.html" class="btn primary">Next: Education in Zion →</a></div>
+  </div>
+
+  <footer>© <span id="year"></span> Sarah Porter · <a href="https://www.linkedin.com/in/sarah-porter-byu2028" target="_blank" rel="noopener">LinkedIn</a> · <a href="mailto:sarahjunderwood18@gmail.com">sarahjunderwood18@gmail.com</a></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
